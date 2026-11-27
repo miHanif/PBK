@@ -3,8 +3,8 @@
     <h4>{{ product.name }}</h4>
     <p>Harga: Rp {{ product.price.toLocaleString('id-ID') }}</p>
     <div class="actions">
-      <button @click="$emit('buy', product)" class="btn-buy">🛒 Beli</button>
-      <button @click="$emit('favorite', product)" class="btn-fav">❤️ Favorit</button>
+      <button @click="$emit('buy', product)" class="btn-buy"> Beli</button>
+      <button @click="$emit('favorite', product)" class="btn-fav"> Favorit</button>
     </div>
   </div>
 </template>
